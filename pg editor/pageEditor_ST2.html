@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - provide your student name</title>
+
+    <link rel="stylesheet" href="css/pageEditor_validator.css"> <!-- External CSS link -->
+
+</head>
+<body>
+    
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    
+
+    <section class="stud">
+        <h2>abdul rahman mohammwed nazar , student 02</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="home">Home Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>
+                            <ul>
+                                <li><span>&lt;header&gt;</span>: Not explicitly used, but the <li><span>&lt;nav&gt;</span>  acts as the top navigation bar containing links to sections like "Home," "Sitemap," "Feedback," and "About Us." The website's logo is also placed here.</li>
+                                <li><span>&lt;nav&gt;</span>: Holds the navigation links and the logo inside a floating menu bar. It is centered on the page and styled with a transparent background and a blur effect to improve readability.</li>
+                                <li><span>&lt;main&gt;</span>: Contains the primary content of the homepage, including an introduction, video sections, and an informative call-to-action related to SDG 15: Life on Land.</li>
+                                <li><span>&lt;div&gt;</span>: Extensively used for layout and styling purposes, including:
+                                    Wrapping images, text, and videos.
+                                    Structuring the footer into three columns.
+                                    Creating interactive content tiles for "Biodiversity," "Human Impact," etc.
+                                </li>
+                                <li><span>&lt;h1&gt;</span> and <span>&lt;h2&gt;</span> : Used to define headings for different sections, such as the main theme "LIFE ON LAND", "About SDG 15," and "Why It Matters."</li>
+                                <li><span>&lt;video&gt;</span>: Embedded within <span>&lt;div&gt;</span> containers to display background animations. Uses the autoplay, loop, and muted attributes for seamless playback.</li>
+                                <li><span>&lt;button&gt;</span>: Placed in the theme switcher to allow users to toggle between different videos. Each button has a preview thumbnail for selection.</li>
+                                <li><span>&lt;footer&gt;</span>: Structured into three parts:
+                                
+                                    Left: Website logo and name.
+                                    Center: "About Us" section with a short description.
+                                    Right: Social media links, student name, and a link to the page editor.</li>
+                                
+                            </ul>  
+                        </p> 
+                    
+                    <h3>Accessibility</h3>
+                        <p>The implemented webpage prioritizes accessibility by using semantic HTML elements such as <span>&lt;nav&gt;</span> for navigation landmarks, <span>&lt;section&gt;</span> for structured content grouping, and properly nested headings (<span>&lt;h1&gt;</span> to<span>&lt;h3&gt;</span>) to enhance screen reader compatibility. Interactive elements like navigation links and video selection buttons are fully keyboard-accessible, allowing users to navigate using the Tab key. To improve readability, the design maintains strong color contrast between text and background, ensuring clarity for users with visual impairments. Additionally, alternative text (alt) descriptions are provided for images, enabling screen readers to convey their meaning. Embedded videos are complemented with descriptive text, ensuring that users who cannot see the visuals still understand the content. The page also employs a responsive layout with flexible widths and scalable text, ensuring accessibility across different screen sizes and zoom levels. These considerations create an inclusive experience, making the website more navigable and usable for all visitors.</p>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p style="text-align: center;"><a href="../pg editor/validation_ST2.html">validation page</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p style="text-align: center;"><a href="../homepage/home-page.html">home page</a></p>
+            </section>
+
+            <section>
+                <h2 id="table">Table</h2>
+                    <h3>Technical Description</h3>
+                        <p>
+                            <ul> 
+                                <li><span>&lt;header&gt;</span>: Not explicitly used, but the <span>&lt;nav&gt;</span> acts as the top navigation bar, containing links to sections like "Home," "Sitemap," "Feedback," and "About Us." It also includes a logo.</li>
+                                <li><span>&lt;nav&gt;</span>: Positioned absolutely at the top of the page with a centered structure. Uses `backdrop-filter: blur(10px);` to create a transparent background with a blur effect for readability. The `box-shadow` adds depth to the navigation bar.</li> 
+                                <li><span>&lt;main&gt;</span>: Contains the primary content of the page, including the "Key Facts & Statistics" section. Styled using `width: 80%; margin: auto; text-align: center;` for a clean and centered layout.</li> 
+                                <li><span>&lt;table&gt;</span>: Displays structured data about SDG 15. Uses `border-collapse: collapse;` for a seamless table structure and alternating row colors with `tbody tr:nth-child(odd) { background-color: #f9f9f9; }` for readability.</li> 
+                                <li><span>&lt;div&gt;</span>: Used to organize sections like the container wrapping the table and text. The `.container` class applies a `box-shadow` and `border-radius` to create a card-like appearance.</li> 
+                                <li><span>&lt;h1&gt;</span> and <span>&lt;h2&gt;</span>: Used for section headings, such as "Key Facts & Statistics." The `.section-title` class styles `<span>&lt;h1&gt;</span>` with `font-size: 2em; color: #3a5a40;` for emphasis.</li> 
+                                <li><span>&lt;img&gt;</span>: Used within the table to display relevant visuals. Image sizes are controlled using CSS, such as `td img { width: 170px; height: 105px; }` for consistency.</li> 
+                                <li><span>&lt;button&gt;</span>: Not used explicitly, but interactions like the "Go to Top" link are styled as buttons with `position: fixed; bottom: 25px; left: 30px;` to remain visible.</li> 
+                                <li><span>&lt;footer&gt;</span>: Structured into three sections: <ul> 
+                                    <li><b>Left:</b> Contains the website logo and name.</li> 
+                                    <li><b>Center:</b> An "About Us" section styled with a box-shadow and a rounded background.</li> 
+                                    <li><b>Right:</b> Includes social media links, the student name, and a page editor button.</li> 
+                                </ul> 
+                                <li>The footer uses `background: linear-gradient(to bottom, #013312, #038c5a);` for a smooth gradient effect.</li> 
+                            </ul>
+                    <h3>Accessibility</h3>
+                        <p>Accessibility in this webpage is prioritized through semantic HTML, ensuring assistive technologies can interpret the content effectively. The use of `<span>&lt;nav&gt;</span>`, `<span>&lt;main&gt;</span>, `<span>&lt;footer&gt;</span>` and `<span>&lt;table&gt;</span> elements provides a clear document structure, improving screen reader navigation. Images include descriptive `alt` attributes, allowing visually impaired users to understand their purpose. The color contrast between text and background (e.g., `#3a5a40` headings on a white background) enhances readability for users with low vision. Interactive elements like navigation links and the "Go to Top" button have adequate padding, a clear hover state (`background-color` change), and a focus state for keyboard navigation. The table is structured with `<span>&lt;th&gt;</span> elements for column headings and uses `border-collapse: collapse;` to enhance readability. Additionally, the webpage avoids using auto-playing audio, ensuring a non-disruptive experience for users with cognitive disabilities. The responsive design adapts to different screen sizes, making the content accessible on both desktop and mobile devices..</p>
+                        
+
+                        <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p style="text-align: center;"><a href="../pg editor/validation_ST2.html">validation page</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p style="text-align: center;"><a href="../table/table.html">table page</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>
+                            <ul>
+
+                                <li><span>&lt;nav&gt;</span>: Creates a floating navigation bar centered at the top of the page.  
+                                    <ul>
+                                        <li>Styled using <code>position: absolute</code> and <code>transform: translateX(-50%)</code> to ensure central alignment.</li>
+                                        <li>A transparent background with a blur effect (<code>backdrop-filter: blur(10px)</code>) improves readability while maintaining a modern aesthetic.</li>
+                                        <li>Navigation links (<code>&lt;a&gt;</code>) change color on hover (<code>:hover { background-color: #294B29; }</code>), providing visual feedback.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>&lt;div class="vertical-nav"&gt;</span>: Implements a sticky vertical navigation menu for content sections.  
+                                    <ul>
+                                        <li>Uses <code>position: sticky</code> to stay fixed while scrolling.</li>
+                                        <li>Styled with a gradient background and <code>border-radius</code> to create a smooth, curved appearance.</li>
+                                        <li>Navigation links have a hover effect that changes background color for better user interaction.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>&lt;main&gt;</span>: Holds the primary content including informational sections.  
+                                    <ul>
+                                        <li>Uses <code>width: 80%</code> and <code>margin: auto</code> to center content within the page.</li>
+                                        <li>Headings (<code>&lt;h1&gt;</code> and <code>&lt;h2&gt;</code>) are styled with distinct colors and sizes to create a clear content hierarchy.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>&lt;div class="section"&gt;</span>: Structures key content areas such as "Deforestation" and "Pollution."  
+                                    <ul>
+                                        <li>Uses margin spacing and <code>box-shadow</code> for a card-like appearance.</li>
+                                        <li>Text highlights use <code>font-weight: bold</code> and a distinct color (<code>.highlight { color: #C0392B; }</code>) to emphasize important information.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>&lt;img&gt;</span>: Displays relevant images within content sections.  
+                                    <ul>
+                                        <li>Images are set to fixed dimensions (<code>width: 400px; height: 250px;</code>) for consistency.</li>
+                                        <li>They are aligned within sections to maintain a balanced layout.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>&lt;footer&gt;</span>: Divided into three columns for structure.  
+                                    <ul>
+                                        <li>Utilizes <code>display: flex</code> to distribute content evenly.</li>
+                                        <li>The footer remains fixed at the bottom using <code>position: fixed</code> and a gradient background.</li>
+                                        <li>Contains sections for "About Us," social media links, and a student name area.</li>
+                                    </ul>
+                                </li>
+                            
+                                <li><span>CSS Enhancements:</span>  
+                                    <ul>
+                                        <li><code>background-image</code> on the body ensures a consistent visual theme.</li>
+                                        <li>Content containers use <code>display: flex</code> for responsive arrangement.</li>
+                                        <li>The <code>.cta</code> section is styled with bold colors and a shadow effect to emphasize the final message.</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </p>
+                        
+                    <h3>Accessibility</h3>
+                        <p>This page ensures accessibility by using a well-structured layout that improves screen reader support, maintaining high text-to-background contrast for readability, and providing clear navigation with hover and focus states for keyboard users. The vertical menu allows easy section access, while images include descriptions for visually impaired users. A quick navigation button enhances usability, and the responsive design ensures the content is accessible across different devices, creating an inclusive and user-friendly experience.</p>
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p style="text-align: center;"><a href="../pg editor/validation_ST2.html">Include a link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p style="text-align: center;"><a href="../content-page/content_st02.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>During the implementation process, I did not face many issues, but one minor challenge was ensuring the footer remained properly structured and visible without overlapping content. Initially, the footer’s fixed positioning caused it to interfere with lower sections of the page, making some content difficult to read. This was resolved by adjusting the page’s bottom margin to create enough space, ensuring the footer stayed in place without obstructing important information. From this, I learned the importance of testing layout elements across different screen sizes to maintain a clean and functional design.</p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>The pages I have created align with <b>Janet regulations</b> governing web page publication by ensuring compliance with key standards related to accessibility, security, and responsible content management. The site follows <b>web accessibility guidelines</b> by using a structured layout, readable fonts, proper color contrast, and alternative text for images, making it more inclusive for users with disabilities. <b>Security best practices</b> are considered by avoiding unnecessary external scripts and ensuring links are properly formatted to prevent vulnerabilities. Additionally, the content remains <b>educational and non-offensive</b>, adhering to ethical publication guidelines. While the pages meet general compliance standards, further improvements, such as enhanced data protection measures and content moderation features, could further strengthen compliance with <b>Janet’s regulations</b>.</p> 
+
+                    
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                
+                    <ul class="ref">
+                        <li>iStock (2025) <i>iStock.</i> Available at: <a href="https://www.istockphoto.com/">https://www.istockphoto.com/</a> (Last accessed: 9 march 2025).</li>
+                        <li>freepik (2025) <i>freepik.</i> Available at :<a href="https://www.freepik.com/">https://www.freepik.com/</a> </li>
+                        <li>pexels (2025) <i>pexels.</i> Available at : <a href="https://www.pexels.com/">https://www.pexels.com/</a></li>
+                        <li>Duckett, J., 2011. HTML and CSS: Design and Build Websites,<i>John Willey&Sons. Inc. Indianappolis.</i></li>
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                
+                <li>Student 2</li>
+                    <ul>
+                        <li><a href="#">Home page </a></li>
+                        <li><a href="#">Table page</a></li>
+                        <li><a href="#">Content page</a></li>
+                    </ul>
+                
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        
+    </footer>
+</body>
+</html>

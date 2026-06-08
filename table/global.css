@@ -1,0 +1,256 @@
+
+
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+}
+
+html, body {
+    background-color: #fff;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 16px;
+    margin: 0;
+    margin-bottom: 250px;
+}
+
+main {
+    padding: 300px 0;
+    width: 80%;
+    margin: auto;
+    min-width: 460px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 60px;
+}
+
+/* Navbar Styles */
+nav {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 10px 14px 18px rgba(0, 0, 0, 0.2);
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 15px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+.nav-center{
+    text-align: center;
+}
+nav .logo {
+    width: 50px;
+    height: auto;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    background-color: #294B29;
+}
+.nav-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.nav-dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    min-width: 150px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    z-index: 1001;
+}
+
+.nav-dropdown-content a {
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-radius: 0;
+}
+
+.nav-dropdown-content a:hover {
+    background-color: #294B29;
+    color: white;
+}
+
+.nav-dropdown:hover .nav-dropdown-content {
+    display: block;
+}
+
+/* Update footer structure for three-column layout */
+footer {
+    width: 100%;
+    height: 250px;
+    position: fixed;
+    bottom: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, #013312, #038c5a);
+}
+
+.footer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Style the left side (logo and website name) */
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 25%;
+}
+
+.footer-img img {
+    width: 100px;
+    height: 100px;
+}
+
+.website-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+}
+
+/* Style the middle section (About Us) */
+.footer-middle {
+    width: 30%;
+}
+
+.about-us {
+    background-color: #026d44;
+    width: 100%;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 10px 14px 18px rgba(0, 0, 0, 0.2);
+    padding: 13px 20px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.about-us h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.about-us p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Style the right side */
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 30%;
+}
+
+/* Make all footer elements consistent */
+.student-name, .social-media, .page-editor {
+    font-family: sans-serif;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 10px 14px 18px rgba(0, 0, 0, 0.2);
+    padding: 13px 20px;
+    margin: 5px 0;
+    color: #fff;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.student-name {
+    background-color: #025334;
+    font-weight: bold;
+}
+
+.social-media {
+    background-color: #025c3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-media-aligning {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.social-media a i {
+    font-size: 25px;
+    color: #fff;
+}
+
+.page-editor {
+    background-color: #038c5a;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.page-editor:hover {
+    background-color: #025c3a;
+}
+.go-to-top {
+    position: fixed;
+    bottom: 25px; /* Positioned above the footer */
+    left: 30px;
+    background-color: #038c5a;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px; /* Curved borders */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.go-to-top:hover {
+    background-color: #025c3a;
+}

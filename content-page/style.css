@@ -1,0 +1,144 @@
+/* Vertical navigation styles */
+body {
+    background-image: url('background-pic.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: rgb(23, 15, 15);
+        font-family: 'poppins';
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 100vh;
+   
+        
+       
+}
+
+#first-pic, #sec-pic, #third-pic {
+    width: 400px;
+    height: 250px;
+}
+
+.content-container {
+    display: flex;
+    width: 90%;
+    margin: 150px auto 0;
+}
+
+.vertical-nav {
+    width: 250px;
+    background: linear-gradient(to bottom, #013312, #038c5a);
+    border-radius: 15px;
+    padding: 20px;
+    margin-right: 30px;
+    box-shadow: 10px 14px 18px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 150px;
+    height: fit-content;
+    color: white;
+}
+
+.vertical-nav h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.vertical-nav ul {
+    padding: 0;
+}
+
+.vertical-nav li {
+    margin-bottom: 15px;
+}
+
+.vertical-nav a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.vertical-nav a:hover {
+    background-color: #294B29;
+}
+
+.vertical-nav .icon {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+/* Main content styles */
+.main-content {
+    flex-grow: 1;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 10px 14px 18px rgba(0, 0, 0, 0.2);
+}
+
+.main-content h1 {
+    color: #0ebd5a;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.main-content h2 {
+    color: #2E8B57;
+    font-size: 22px;
+    margin: 25px 0 15px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.highlight {
+    font-weight: bold;
+    color: #C0392B;
+}
+
+.cta {
+    background: #2E8B57;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.1);
+}
+
+main {
+    padding: 0;
+    width: 100%;
+    margin: 0;
+    min-width: auto;
+    text-align: left;
+    text-transform: none;
+    font-size: 16px;
+}
+
+.main-content p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.main-content ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.main-content li {
+    margin-bottom: 10px;
+    list-style: disc;
+}
